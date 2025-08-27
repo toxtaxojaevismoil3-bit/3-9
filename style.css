@@ -1,0 +1,49 @@
+@import url('./css/header.css');
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.con{
+    max-width: 1048px;
+    width: 100%;
+    margin: 0 auto;
+}
+.vid{
+   width: 100%;
+}
+.wraper{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    z-index: -1;
+}
+.vid2{
+   width: 100%;
+}
+.wrap2{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 850px;
+    z-index: -1;
+}
+.wrap23{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 1650px;
+    z-index: -1;
+}
+.vid23{
+   width: 100%;
+}
